@@ -1,0 +1,15 @@
+/home/kawiri/iseesharp/Laby/laby7/Laby7/bin/Debug/net10.0/Laby7
+/home/kawiri/iseesharp/Laby/laby7/Laby7/bin/Debug/net10.0/Laby7.deps.json
+/home/kawiri/iseesharp/Laby/laby7/Laby7/bin/Debug/net10.0/Laby7.runtimeconfig.json
+/home/kawiri/iseesharp/Laby/laby7/Laby7/bin/Debug/net10.0/Laby7.dll
+/home/kawiri/iseesharp/Laby/laby7/Laby7/bin/Debug/net10.0/Laby7.pdb
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.GeneratedMSBuildEditorConfig.editorconfig
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.AssemblyInfoInputs.cache
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.AssemblyInfo.cs
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.csproj.CoreCompileInputs.cache
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.sourcelink.json
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.dll
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/refint/Laby7.dll
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.pdb
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/Laby7.genruntimeconfig.cache
+/home/kawiri/iseesharp/Laby/laby7/Laby7/obj/Debug/net10.0/ref/Laby7.dll
